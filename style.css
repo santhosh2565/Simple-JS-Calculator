@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #3a3845;
+    font-family: system-ui, sans-serif;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 360px;
+    background: #ffffff;
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+#display {
+    width: 100%;
+    height: 64px;
+    font-size: 28px;
+    text-align: right;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: #f7f7f7;
+    margin-bottom: 16px;
+    border: 2px solid #3a3845;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 56px;
+    font-size: 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #e0e0e0;
+    touch-action: manipulation;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+.operator {
+    background: #ffb74d;
+}
+
+.equals {
+    background: #4caf50;
+    color: #fff;
+}
+
+.delete {
+    background: #6a88ec;
+    color: #fff;
+    grid-column: 3 / span 1;
+}
+
+.clear {
+    background: #ef5350;
+    color: #fff;
+    grid-column: 4 / span 1;
+}
+
+.logo {
+    grid-column: 1 /span 2;
+    font-family: 'Courier New', Courier, monospace;
+    letter-spacing: 1px;
+    font-size: 20px;
+    font-weight: bolder;
+    margin: 15px 0;
+    color: #3a3845;
+    text-align: center;
+}
